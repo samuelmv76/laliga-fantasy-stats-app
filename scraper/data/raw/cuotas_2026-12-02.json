@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "source": "https://www.football-data.co.uk/fixtures.csv",
+  "matches": [
+    {
+      "kickoff": "2026-12-02T19:00:00+01:00",
+      "date": "2026-12-02",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "odds": {
+        "home": 5.81,
+        "draw": 5.19,
+        "away": 1.43
+      }
+    },
+    {
+      "kickoff": "2026-12-02T21:30:00+01:00",
+      "date": "2026-12-02",
+      "home": "Barcelona",
+      "away": "Atlético",
+      "odds": {
+        "home": 1.38,
+        "draw": 5.43,
+        "away": 6.24
+      }
+    }
+  ]
+}
