@@ -1,12 +1,6 @@
 {
   "Alavés": [
     {
-      "matchday": 15,
-      "opponent": "Espanyol",
-      "home": true,
-      "kickoff": "2026-12-04T21:00:00+01:00"
-    },
-    {
       "matchday": 16,
       "opponent": "Levante",
       "home": false,
@@ -35,6 +29,12 @@
       "opponent": "Villarreal",
       "home": false,
       "kickoff": "2027-01-17T20:00:00+01:00"
+    },
+    {
+      "matchday": 21,
+      "opponent": "Barcelona",
+      "home": true,
+      "kickoff": "2027-01-24T20:00:00+01:00"
     }
   ],
   "Athletic": [
@@ -42,7 +42,12 @@
       "matchday": 15,
       "opponent": "Real Madrid",
       "home": true,
-      "kickoff": "2026-12-06T16:15:00+01:00"
+      "kickoff": "2026-12-06T16:15:00+01:00",
+      "odds": {
+        "home": 5.03,
+        "draw": 4.51,
+        "away": 1.54
+      }
     },
     {
       "matchday": 16,
@@ -80,7 +85,12 @@
       "matchday": 15,
       "opponent": "Betis",
       "home": true,
-      "kickoff": "2026-12-06T21:00:00+01:00"
+      "kickoff": "2026-12-06T21:00:00+01:00",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.31,
+        "away": 4.77
+      }
     },
     {
       "matchday": 16,
@@ -118,7 +128,12 @@
       "matchday": 15,
       "opponent": "Celta",
       "home": true,
-      "kickoff": "2026-12-05T21:00:00+01:00"
+      "kickoff": "2026-12-05T21:00:00+01:00",
+      "odds": {
+        "home": 1.15,
+        "draw": 8.47,
+        "away": 13.31
+      }
     },
     {
       "matchday": 16,
@@ -156,7 +171,12 @@
       "matchday": 15,
       "opponent": "Atlético",
       "home": false,
-      "kickoff": "2026-12-06T21:00:00+01:00"
+      "kickoff": "2026-12-06T21:00:00+01:00",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.31,
+        "away": 4.77
+      }
     },
     {
       "matchday": 16,
@@ -194,7 +214,12 @@
       "matchday": 15,
       "opponent": "Barcelona",
       "home": false,
-      "kickoff": "2026-12-05T21:00:00+01:00"
+      "kickoff": "2026-12-05T21:00:00+01:00",
+      "odds": {
+        "home": 1.15,
+        "draw": 8.47,
+        "away": 13.31
+      }
     },
     {
       "matchday": 16,
@@ -270,7 +295,12 @@
       "matchday": 15,
       "opponent": "Osasuna",
       "home": false,
-      "kickoff": "2026-12-06T14:00:00+01:00"
+      "kickoff": "2026-12-06T14:00:00+01:00",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.41,
+        "away": 3.63
+      }
     },
     {
       "matchday": 16,
@@ -305,12 +335,6 @@
   ],
   "Espanyol": [
     {
-      "matchday": 15,
-      "opponent": "Alavés",
-      "home": false,
-      "kickoff": "2026-12-04T21:00:00+01:00"
-    },
-    {
       "matchday": 16,
       "opponent": "Celta",
       "home": true,
@@ -339,6 +363,12 @@
       "opponent": "Levante",
       "home": false,
       "kickoff": "2027-01-17T20:00:00+01:00"
+    },
+    {
+      "matchday": 21,
+      "opponent": "Villarreal",
+      "home": true,
+      "kickoff": "2027-01-24T20:00:00+01:00"
     }
   ],
   "Getafe": [
@@ -346,7 +376,12 @@
       "matchday": 15,
       "opponent": "Valencia",
       "home": true,
-      "kickoff": "2026-12-06T18:30:00+01:00"
+      "kickoff": "2026-12-06T18:30:00+01:00",
+      "odds": {
+        "home": 2.44,
+        "draw": 2.9,
+        "away": 3.16
+      }
     },
     {
       "matchday": 16,
@@ -358,7 +393,7 @@
       "matchday": 17,
       "opponent": "Levante",
       "home": true,
-      "kickoff": "2026-12-20T20:00:00+01:00"
+      "kickoff": "2026-12-20T18:30:00+01:00"
     },
     {
       "matchday": 18,
@@ -396,7 +431,7 @@
       "matchday": 17,
       "opponent": "Getafe",
       "home": false,
-      "kickoff": "2026-12-20T20:00:00+01:00"
+      "kickoff": "2026-12-20T18:30:00+01:00"
     },
     {
       "matchday": 18,
@@ -422,7 +457,12 @@
       "matchday": 15,
       "opponent": "Sevilla",
       "home": false,
-      "kickoff": "2026-12-07T21:00:00+01:00"
+      "kickoff": "2026-12-07T21:00:00+01:00",
+      "odds": {
+        "home": 1.42,
+        "draw": 4.51,
+        "away": 6.98
+      }
     },
     {
       "matchday": 16,
@@ -460,7 +500,12 @@
       "matchday": 15,
       "opponent": "Elche",
       "home": true,
-      "kickoff": "2026-12-06T14:00:00+01:00"
+      "kickoff": "2026-12-06T14:00:00+01:00",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.41,
+        "away": 3.63
+      }
     },
     {
       "matchday": 16,
@@ -574,7 +619,12 @@
       "matchday": 15,
       "opponent": "Athletic",
       "home": false,
-      "kickoff": "2026-12-06T16:15:00+01:00"
+      "kickoff": "2026-12-06T16:15:00+01:00",
+      "odds": {
+        "home": 5.03,
+        "draw": 4.51,
+        "away": 1.54
+      }
     },
     {
       "matchday": 16,
@@ -612,7 +662,12 @@
       "matchday": 15,
       "opponent": "Villarreal",
       "home": false,
-      "kickoff": "2026-12-05T18:30:00+01:00"
+      "kickoff": "2026-12-05T18:30:00+01:00",
+      "odds": {
+        "home": 1.77,
+        "draw": 4.18,
+        "away": 3.83
+      }
     },
     {
       "matchday": 16,
@@ -650,7 +705,12 @@
       "matchday": 15,
       "opponent": "Málaga",
       "home": true,
-      "kickoff": "2026-12-07T21:00:00+01:00"
+      "kickoff": "2026-12-07T21:00:00+01:00",
+      "odds": {
+        "home": 1.42,
+        "draw": 4.51,
+        "away": 6.98
+      }
     },
     {
       "matchday": 16,
@@ -688,7 +748,12 @@
       "matchday": 15,
       "opponent": "Getafe",
       "home": false,
-      "kickoff": "2026-12-06T18:30:00+01:00"
+      "kickoff": "2026-12-06T18:30:00+01:00",
+      "odds": {
+        "home": 2.44,
+        "draw": 2.9,
+        "away": 3.16
+      }
     },
     {
       "matchday": 16,
@@ -726,7 +791,12 @@
       "matchday": 15,
       "opponent": "Real Sociedad",
       "home": true,
-      "kickoff": "2026-12-05T18:30:00+01:00"
+      "kickoff": "2026-12-05T18:30:00+01:00",
+      "odds": {
+        "home": 1.77,
+        "draw": 4.18,
+        "away": 3.83
+      }
     },
     {
       "matchday": 16,
