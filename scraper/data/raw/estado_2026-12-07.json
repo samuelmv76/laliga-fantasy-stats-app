@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-07",
+  "players": [
+    {
+      "slug": "14045",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta abril",
+      "playProbability": 0
+    },
+    {
+      "slug": "16186",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta abril",
+      "playProbability": 0
+    },
+    {
+      "slug": "7902",
+      "status": "duda",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja hasta mediados de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "5124",
+      "status": "duda",
+      "note": "Molestias en el aductor",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "5859",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta mayo",
+      "playProbability": 0
+    },
+    {
+      "slug": "11676",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta enero 2027",
+      "playProbability": 0
+    },
+    {
+      "slug": "5245",
+      "status": "duda",
+      "note": "Lesión en el sóleo",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "13830",
+      "status": "duda",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "5134",
+      "status": "lesion",
+      "note": "Lesión de gemelo",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "4434",
+      "status": "lesion",
+      "note": "Esguince de rodilla",
+      "until": "Baja hasta mediados de enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "7257",
+      "status": "lesion",
+      "note": "Molestias en los isquiotibiales",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "11520",
+      "status": "lesion",
+      "note": "Lesión en el bíceps femoral",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "16765",
+      "status": "lesion",
+      "note": "Lesión de tobillo",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "10658",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta marzo",
+      "playProbability": 0
+    },
+    {
+      "slug": "6210",
+      "status": "lesion",
+      "note": "Lesión de gemelo",
+      "until": "Baja hasta principios de enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "17663",
+      "status": "lesion",
+      "note": "Lesión muscular en el muslo",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "1882",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "2417",
+      "status": "duda",
+      "note": "Molestias musculares",
+      "until": "Duda para la jornada 16",
+      "playProbability": 30
+    },
+    {
+      "slug": "13864",
+      "status": null,
+      "note": "Sobrecarga en la cadera",
+      "until": "Disponible para la jornada 16",
+      "playProbability": 70
+    },
+    {
+      "slug": "3717",
+      "status": "lesion",
+      "note": "Lesión de rodilla",
+      "until": "Baja hasta enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "13808",
+      "status": "duda",
+      "note": "Sometido a artroscopia en la rodilla",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "9744",
+      "status": "duda",
+      "note": "Elongación en el recto anterior",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "16976",
+      "status": "lesion",
+      "note": "Lesión en el sóleo",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "18030",
+      "status": "duda",
+      "note": "Lesión en el bíceps femoral",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "11562",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "9695",
+      "status": "duda",
+      "note": "Lesión en el aductor",
+      "until": "Baja hasta mediados de diciembre",
+      "playProbability": 10
+    },
+    {
+      "slug": "12922",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "6882",
+      "status": null,
+      "note": "Indisposición",
+      "until": "Disponible para la jornada 16",
+      "playProbability": 30
+    },
+    {
+      "slug": "15957",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta julio",
+      "playProbability": 0
+    },
+    {
+      "slug": "11863",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta junio",
+      "playProbability": 0
+    },
+    {
+      "slug": "8228",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "2751",
+      "status": "duda",
+      "note": "Rotura completa del tendón proximal del bíceps femoral",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "15316",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "9987",
+      "status": null,
+      "note": "Contusión en la rodilla",
+      "until": "Disponible para la jornada 16",
+      "playProbability": 90
+    },
+    {
+      "slug": "340",
+      "status": "lesion",
+      "note": "Lesión de rodilla",
+      "until": "Baja indefinida",
+      "playProbability": 0
+    },
+    {
+      "slug": "13780",
+      "status": "lesion",
+      "note": "Rotura de ligamento cruzado y menisco",
+      "until": "Baja hasta mayo 2027",
+      "playProbability": 0
+    },
+    {
+      "slug": "790",
+      "status": "duda",
+      "note": "Lesión en el sóleo",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "3881",
+      "status": "duda",
+      "note": "Lesión muscular en el muslo",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "5083",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "3178",
+      "status": "duda",
+      "note": "Lesión en el aductor",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "14816",
+      "status": "duda",
+      "note": "Molestias en la rodilla",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "8088",
+      "status": "lesion",
+      "note": "Rotura en el recto interno",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "4976",
+      "status": "lesion",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "6605",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta junio",
+      "playProbability": 0
+    },
+    {
+      "slug": "10860",
+      "status": "lesion",
+      "note": "Lesión en el bíceps femoral",
+      "until": "Baja confirmada para la jornada 15",
+      "playProbability": 0
+    },
+    {
+      "slug": "7686",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta abril",
+      "playProbability": 0
+    },
+    {
+      "slug": "15344",
+      "status": "lesion",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja hasta febrero-marzo",
+      "playProbability": 0
+    },
+    {
+      "slug": "13984",
+      "status": "lesion",
+      "note": "Rotura de menisco",
+      "until": "Baja hasta enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "829",
+      "status": "duda",
+      "note": "Lesión de gemelo",
+      "until": "Baja hasta mediados de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "841",
+      "status": "duda",
+      "note": "Molestias musculares",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "11230",
+      "status": "duda",
+      "note": "Lesión en el sóleo",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "18316",
+      "status": "duda",
+      "note": "Esguince de rodilla",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "10336",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta junio",
+      "playProbability": 0
+    },
+    {
+      "slug": "8972",
+      "status": "sancion",
+      "note": "Acumulación de tarjetas 1r ciclo J15 J10 J8 J7 J1",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "6890",
+      "status": "lesion",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "14155",
+      "status": "lesion",
+      "note": "Rotura en los isquiotibiales",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "13822",
+      "status": "lesion",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja hasta finales de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "5705",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta agosto",
+      "playProbability": 0
+    },
+    {
+      "slug": "12651",
+      "status": "lesion",
+      "note": "Fractura de tibia",
+      "until": "Baja hasta enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "5228",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 30
+    },
+    {
+      "slug": "6631",
+      "status": "lesion",
+      "note": "Rotura de ligamento cruzado y menisco",
+      "until": "Baja hasta enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "12639",
+      "status": "duda",
+      "note": "Operado de la tibia",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "3429",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "4884",
+      "status": "duda",
+      "note": "Lesión en el sóleo",
+      "until": "Duda para la jornada 16",
+      "playProbability": 50
+    },
+    {
+      "slug": "6363",
+      "status": "lesion",
+      "note": "Rotura en los isquiotibiales",
+      "until": "Baja hasta mayo",
+      "playProbability": 0
+    },
+    {
+      "slug": "2807",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "6446",
+      "status": "duda",
+      "note": "Lesión en el sóleo",
+      "until": "Baja hasta mediados de diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "8703",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta julio",
+      "playProbability": 0
+    },
+    {
+      "slug": "9317",
+      "status": "lesion",
+      "note": "Fractura de tibia",
+      "until": "Baja hasta junio",
+      "playProbability": 0
+    },
+    {
+      "slug": "16236",
+      "status": "lesion",
+      "note": "Luxación acromioclavicular",
+      "until": "Baja hasta enero",
+      "playProbability": 0
+    },
+    {
+      "slug": "4208",
+      "status": "duda",
+      "note": "Lesión en el recto anterior",
+      "until": "Duda para la jornada 15",
+      "playProbability": 0
+    },
+    {
+      "slug": "3736",
+      "status": null,
+      "note": "Molestias sin determinar",
+      "until": "Disponible para la jornada 15",
+      "playProbability": 50
+    },
+    {
+      "slug": "9201",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "15928",
+      "status": "lesion",
+      "note": "Lesión en los isquiotibiales",
+      "until": "Baja confirmada para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "9304",
+      "status": "lesion",
+      "note": "Rotura de lig. cruzado anterior",
+      "until": "Baja hasta diciembre",
+      "playProbability": 0
+    },
+    {
+      "slug": "8684",
+      "status": "duda",
+      "note": "Lesión en el aductor",
+      "until": "Duda para la jornada 16",
+      "playProbability": 0
+    },
+    {
+      "slug": "7676",
+      "status": null,
+      "note": "Trabajo al margen",
+      "until": "Baja por sanción",
+      "playProbability": 80
+    },
+    {
+      "slug": "14022",
+      "status": "lesion",
+      "note": "Rotura en los isquiotibiales",
+      "until": "Baja hasta abril",
+      "playProbability": 0
+    },
+    {
+      "slug": "17695",
+      "status": "lesion",
+      "note": "Operado del tobillo",
+      "until": "baja hasta finales de febrero",
+      "playProbability": 0
+    },
+    {
+      "slug": "4705",
+      "status": "duda",
+      "note": "Molestias musculares",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "9763",
+      "status": "duda",
+      "note": "Molestias sin determinar",
+      "until": "Duda para la jornada 16",
+      "playProbability": 10
+    },
+    {
+      "slug": "10114",
+      "status": "duda",
+      "note": "Esguince de rodilla",
+      "until": "Duda para la jornada 16",
+      "playProbability": 40
+    },
+    {
+      "slug": "11214",
+      "status": "sancion",
+      "note": "Sanción disciplinaria (2/3)",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "10220",
+      "status": "sancion",
+      "note": "Roja directa",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "8944",
+      "status": "sancion",
+      "note": "Acumulación de tarjetas 1r ciclo J15 J10 J8 J7 J4",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "17161",
+      "status": "sancion",
+      "note": "Doble amarilla",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "9669",
+      "status": "sancion",
+      "note": "Roja directa",
+      "until": null,
+      "playProbability": 0
+    },
+    {
+      "slug": "2802",
+      "status": "sancion",
+      "note": "Acumulación de tarjetas 1r ciclo J15 J23 J12 J3 J2",
+      "until": null,
+      "playProbability": 0
+    }
+  ]
+}

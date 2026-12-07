@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-07",
+  "source": "https://www.football-data.co.uk/fixtures.csv",
+  "matches": [
+    {
+      "kickoff": "2026-12-04T21:00:00+01:00",
+      "date": "2026-12-04",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "odds": {
+        "home": 1.93,
+        "draw": 3.38,
+        "away": 3.98
+      }
+    },
+    {
+      "kickoff": "2026-12-05T14:00:00+01:00",
+      "date": "2026-12-05",
+      "home": "Santander",
+      "away": "Deportivo",
+      "odds": {
+        "home": 2.3,
+        "draw": 3.71,
+        "away": 2.77
+      }
+    },
+    {
+      "kickoff": "2026-12-05T16:15:00+01:00",
+      "date": "2026-12-05",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "odds": {
+        "home": 1.77,
+        "draw": 3.77,
+        "away": 4.26
+      }
+    },
+    {
+      "kickoff": "2026-12-05T18:30:00+01:00",
+      "date": "2026-12-05",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "odds": {
+        "home": 1.77,
+        "draw": 4.18,
+        "away": 3.83
+      }
+    },
+    {
+      "kickoff": "2026-12-05T21:00:00+01:00",
+      "date": "2026-12-05",
+      "home": "Barcelona",
+      "away": "Celta",
+      "odds": {
+        "home": 1.15,
+        "draw": 8.47,
+        "away": 13.31
+      }
+    },
+    {
+      "kickoff": "2026-12-06T14:00:00+01:00",
+      "date": "2026-12-06",
+      "home": "Osasuna",
+      "away": "Elche",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.41,
+        "away": 3.63
+      }
+    },
+    {
+      "kickoff": "2026-12-06T16:15:00+01:00",
+      "date": "2026-12-06",
+      "home": "Athletic",
+      "away": "Real Madrid",
+      "odds": {
+        "home": 5.03,
+        "draw": 4.51,
+        "away": 1.54
+      }
+    },
+    {
+      "kickoff": "2026-12-06T18:30:00+01:00",
+      "date": "2026-12-06",
+      "home": "Getafe",
+      "away": "Valencia",
+      "odds": {
+        "home": 2.44,
+        "draw": 2.9,
+        "away": 3.16
+      }
+    },
+    {
+      "kickoff": "2026-12-06T21:00:00+01:00",
+      "date": "2026-12-06",
+      "home": "Atlético",
+      "away": "Betis",
+      "odds": {
+        "home": 1.6,
+        "draw": 4.31,
+        "away": 4.77
+      }
+    },
+    {
+      "kickoff": "2026-12-07T21:00:00+01:00",
+      "date": "2026-12-07",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "odds": {
+        "home": 1.42,
+        "draw": 4.51,
+        "away": 6.98
+      }
+    }
+  ]
+}
