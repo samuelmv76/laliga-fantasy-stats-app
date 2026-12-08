@@ -419,17 +419,6 @@
   ],
   "Málaga": [
     {
-      "matchday": 15,
-      "opponent": "Sevilla",
-      "home": false,
-      "kickoff": "2026-12-07T21:00:00+01:00",
-      "odds": {
-        "home": 1.42,
-        "draw": 4.51,
-        "away": 6.98
-      }
-    },
-    {
       "matchday": 16,
       "opponent": "Barcelona",
       "home": true,
@@ -458,6 +447,12 @@
       "opponent": "Real Madrid",
       "home": true,
       "kickoff": "2027-01-17T20:00:00+01:00"
+    },
+    {
+      "matchday": 21,
+      "opponent": "Real Sociedad",
+      "home": false,
+      "kickoff": "2027-01-24T20:00:00+01:00"
     }
   ],
   "Osasuna": [
@@ -652,17 +647,6 @@
   ],
   "Sevilla": [
     {
-      "matchday": 15,
-      "opponent": "Málaga",
-      "home": true,
-      "kickoff": "2026-12-07T21:00:00+01:00",
-      "odds": {
-        "home": 1.42,
-        "draw": 4.51,
-        "away": 6.98
-      }
-    },
-    {
       "matchday": 16,
       "opponent": "Elche",
       "home": false,
@@ -691,6 +675,12 @@
       "opponent": "Rayo",
       "home": false,
       "kickoff": "2027-01-17T20:00:00+01:00"
+    },
+    {
+      "matchday": 21,
+      "opponent": "Valencia",
+      "home": false,
+      "kickoff": "2027-01-24T20:00:00+01:00"
     }
   ],
   "Valencia": [
