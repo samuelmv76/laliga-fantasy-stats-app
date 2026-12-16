@@ -16,7 +16,7 @@
       "matchday": 19,
       "opponent": "Real Sociedad",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T14:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -54,7 +54,7 @@
       "matchday": 19,
       "opponent": "Villarreal",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T18:30:00+01:00"
     },
     {
       "matchday": 20,
@@ -92,7 +92,7 @@
       "matchday": 19,
       "opponent": "Racing",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T14:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -130,7 +130,7 @@
       "matchday": 19,
       "opponent": "Osasuna",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -168,7 +168,7 @@
       "matchday": 19,
       "opponent": "Espanyol",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T16:15:00+01:00"
     },
     {
       "matchday": 20,
@@ -206,7 +206,7 @@
       "matchday": 19,
       "opponent": "Sevilla",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-11T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -244,7 +244,7 @@
       "matchday": 19,
       "opponent": "Rayo",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T16:15:00+01:00"
     },
     {
       "matchday": 20,
@@ -282,7 +282,7 @@
       "matchday": 19,
       "opponent": "Getafe",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-08T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -320,7 +320,7 @@
       "matchday": 19,
       "opponent": "Betis",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T16:15:00+01:00"
     },
     {
       "matchday": 20,
@@ -358,7 +358,7 @@
       "matchday": 19,
       "opponent": "Elche",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-08T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -396,7 +396,7 @@
       "matchday": 19,
       "opponent": "Real Madrid",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -434,7 +434,7 @@
       "matchday": 19,
       "opponent": "Valencia",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T18:30:00+01:00"
     },
     {
       "matchday": 20,
@@ -472,7 +472,7 @@
       "matchday": 19,
       "opponent": "Barcelona",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -510,7 +510,7 @@
       "matchday": 19,
       "opponent": "Atlético",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T14:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -548,7 +548,7 @@
       "matchday": 19,
       "opponent": "Deportivo",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T16:15:00+01:00"
     },
     {
       "matchday": 20,
@@ -586,7 +586,7 @@
       "matchday": 19,
       "opponent": "Levante",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -624,7 +624,7 @@
       "matchday": 19,
       "opponent": "Alavés",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T14:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -662,7 +662,7 @@
       "matchday": 19,
       "opponent": "Celta",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-11T21:00:00+01:00"
     },
     {
       "matchday": 20,
@@ -700,7 +700,7 @@
       "matchday": 19,
       "opponent": "Málaga",
       "home": true,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-09T18:30:00+01:00"
     },
     {
       "matchday": 20,
@@ -738,7 +738,7 @@
       "matchday": 19,
       "opponent": "Athletic",
       "home": false,
-      "kickoff": "2027-01-10T20:00:00+01:00"
+      "kickoff": "2027-01-10T18:30:00+01:00"
     },
     {
       "matchday": 20,
