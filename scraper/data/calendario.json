@@ -39,17 +39,6 @@
   ],
   "Athletic": [
     {
-      "matchday": 17,
-      "opponent": "Betis",
-      "home": true,
-      "kickoff": "2026-12-21T21:00:00+01:00",
-      "odds": {
-        "home": 1.91,
-        "draw": 3.72,
-        "away": 3.65
-      }
-    },
-    {
       "matchday": 18,
       "opponent": "Racing",
       "home": false,
@@ -78,6 +67,12 @@
       "opponent": "Sevilla",
       "home": false,
       "kickoff": "2027-01-31T20:00:00+01:00"
+    },
+    {
+      "matchday": 23,
+      "opponent": "Osasuna",
+      "home": true,
+      "kickoff": "2027-02-07T20:00:00+01:00"
     }
   ],
   "Atlético": [
@@ -158,17 +153,6 @@
   ],
   "Betis": [
     {
-      "matchday": 17,
-      "opponent": "Athletic",
-      "home": false,
-      "kickoff": "2026-12-21T21:00:00+01:00",
-      "odds": {
-        "home": 1.91,
-        "draw": 3.72,
-        "away": 3.65
-      }
-    },
-    {
       "matchday": 18,
       "opponent": "Alavés",
       "home": true,
@@ -197,6 +181,12 @@
       "opponent": "Elche",
       "home": true,
       "kickoff": "2027-01-31T20:00:00+01:00"
+    },
+    {
+      "matchday": 23,
+      "opponent": "Sevilla",
+      "home": true,
+      "kickoff": "2027-02-07T20:00:00+01:00"
     }
   ],
   "Celta": [
