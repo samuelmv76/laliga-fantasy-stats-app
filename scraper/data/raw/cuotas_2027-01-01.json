@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-01",
+  "source": "https://www.football-data.co.uk/fixtures.csv",
+  "matches": [
+    {
+      "kickoff": "2027-01-02T14:00:00+01:00",
+      "date": "2027-01-02",
+      "home": "Rayo Vallecano",
+      "away": "Atlético",
+      "odds": {
+        "home": 4.7,
+        "draw": 3.93,
+        "away": 1.67
+      }
+    },
+    {
+      "kickoff": "2027-01-02T16:15:00+01:00",
+      "date": "2027-01-02",
+      "home": "Levante",
+      "away": "Valencia",
+      "odds": {
+        "home": 2.57,
+        "draw": 3.28,
+        "away": 2.69
+      }
+    },
+    {
+      "kickoff": "2027-01-02T18:30:00+01:00",
+      "date": "2027-01-02",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "odds": {
+        "home": 1.62,
+        "draw": 4.13,
+        "away": 4.87
+      }
+    },
+    {
+      "kickoff": "2027-01-02T21:00:00+01:00",
+      "date": "2027-01-02",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "odds": {
+        "home": 12.63,
+        "draw": 7.93,
+        "away": 1.16
+      }
+    },
+    {
+      "kickoff": "2027-01-03T14:00:00+01:00",
+      "date": "2027-01-03",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.78,
+        "away": 3.63
+      }
+    },
+    {
+      "kickoff": "2027-01-03T16:15:00+01:00",
+      "date": "2027-01-03",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "odds": {
+        "home": 1.08,
+        "draw": 11.25,
+        "away": 20.44
+      }
+    },
+    {
+      "kickoff": "2027-01-03T18:30:00+01:00",
+      "date": "2027-01-03",
+      "home": "Málaga",
+      "away": "Elche",
+      "odds": {
+        "home": 2.48,
+        "draw": 3.48,
+        "away": 2.64
+      }
+    },
+    {
+      "kickoff": "2027-01-03T18:30:00+01:00",
+      "date": "2027-01-03",
+      "home": "Santander",
+      "away": "Athletic",
+      "odds": {
+        "home": 4.23,
+        "draw": 4.21,
+        "away": 1.69
+      }
+    },
+    {
+      "kickoff": "2027-01-03T21:00:00+01:00",
+      "date": "2027-01-03",
+      "home": "Celta",
+      "away": "Deportivo",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.44,
+        "away": 3.96
+      }
+    },
+    {
+      "kickoff": "2027-01-04T21:00:00+01:00",
+      "date": "2027-01-04",
+      "home": "Betis",
+      "away": "Alavés",
+      "odds": {
+        "home": 1.67,
+        "draw": 4.02,
+        "away": 4.59
+      }
+    }
+  ]
+}
